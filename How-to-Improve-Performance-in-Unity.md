@@ -15,5 +15,7 @@ _Solution = Combine meshes (its only help when meshes share same material)_
 
 3. **If object doesnt move than mark it as static**
 
+4. **Use light map for Light**
+*ref:https://youtu.be/vU3au56UV_E?t=516
 
 full reference: https://www.youtube.com/watch?v=IrYPkSIvpIw
